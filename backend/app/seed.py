@@ -653,3 +653,11 @@ SEED_ROWS: dict[str, list[dict[str, Any]]] = {
   '报告状态': '年度总结样例3',
   '备注说明': '年度总结样例3'}]
 }
+
+# 巡护救护移交相关模块的示例数据单独维护，避免主文件继续膨胀。
+from app.seed_rescue import PATROL_SEED, RESCUE_OPS_SEED
+
+for _row in PATROL_SEED:
+    if all(_row["id"] != existing["id"] for existing in SEED_ROWS["patrol_record"]):
+        SEED_ROWS["patrol_record"].append(_row)
+SEED_ROWS.update(RESCUE_OPS_SEED)

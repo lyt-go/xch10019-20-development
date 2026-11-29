@@ -251,3 +251,12 @@ h2 {
     max-height: 90dvh;
   }
 }
+
+/* 救护值班工作台 */
+.section-title { font-size: 15px; margin: 20px 0 8px; color: #254d40; }
+.stat-text { font: 600 16px/1.6 "IBM Plex Mono", monospace; }
+.trace-list { display: grid; grid-template-columns: 120px 1fr; gap: 6px 12px; font-size: 13px; }
+.trace-list dt { color: var(--muted); }
+.trace-list dd { margin: 0; }
+.trace-itinerary, .trace-tasks { font-size: 13px; padding-left: 20px; }
+.trace-itinerary li, .trace-tasks li { margin-bottom: 4px; }
